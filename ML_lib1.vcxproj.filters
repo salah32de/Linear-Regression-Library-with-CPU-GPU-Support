@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="test">
+      <UniqueIdentifier>{69bb056c-40cc-4e40-a20c-68440f3029bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{eadd0c12-ad09-4a61-99e5-742feac89eab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{41164652-7db5-4892-a02e-c4e92fee14f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Data">
+      <UniqueIdentifier>{37d77c80-9c7a-4fc5-830f-4977f7c27072}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\core">
+      <UniqueIdentifier>{087ff6a1-c06d-4a0b-b4c6-91d5683dbff2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\matrix">
+      <UniqueIdentifier>{7720c8e8-5b5c-41c0-9880-6b7b0ad18201}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\model">
+      <UniqueIdentifier>{452f215e-1d8a-4204-8f87-6d68be2a72f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\matrix">
+      <UniqueIdentifier>{6d387f37-1eac-489c-aeb3-07a13a265ef1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\model">
+      <UniqueIdentifier>{a9efdfc0-1621-48f1-a23d-0d560ed63a1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\data">
+      <UniqueIdentifier>{82480808-aa0e-49bf-8b73-487fc84edfb5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{1cbe9b6b-14ad-4d94-8ae5-d1ce6cd5a314}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Header.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="matrix.h">
+      <Filter>include\matrix</Filter>
+    </ClInclude>
+    <ClInclude Include="data_loader.h">
+      <Filter>include\data</Filter>
+    </ClInclude>
+    <ClInclude Include="error.h">
+      <Filter>include\core</Filter>
+    </ClInclude>
+    <ClInclude Include="LR.h">
+      <Filter>include\model</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source.c">
+      <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="data_loader.c">
+      <Filter>src\Data</Filter>
+    </ClCompile>
+    <ClCompile Include="test_model.c">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="LR.c">
+      <Filter>src\model</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix_cpu.c">
+      <Filter>src\matrix</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix.c">
+      <Filter>src\matrix</Filter>
+    </ClCompile>
+    <ClCompile Include="test_matrix.c">
+      <Filter>test</Filter>
+    </ClCompile>
+    <ClCompile Include="log.h">
+      <Filter>include\core</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix_cuda.h">
+      <Filter>include\matrix</Filter>
+    </ClCompile>
+    <ClCompile Include="matrix_cpu.h">
+      <Filter>include\matrix</Filter>
+    </ClCompile>
+    <ClCompile Include="error.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="README.file" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\..\..\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.1\include\nvfunctional" />
+  </ItemGroup>
+  <ItemGroup>
+    <CudaCompile Include="matrix_cuda.cu">
+      <Filter>src\matrix</Filter>
+    </CudaCompile>
+  </ItemGroup>
+</Project>
